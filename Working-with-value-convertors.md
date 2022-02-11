@@ -24,8 +24,6 @@ The table below describes how the structures you described will be converted to 
 \* The same types of your Python objects may be converted in a different ways, see the examples below, to find it out.
 
 # Requirements
-Convertors are available in `th2-common` package `3.6.0` version. To install the latest version of th2-common run the following command in the terminal:
-
 ```
 pip install th2-common-utils
 ``` 
