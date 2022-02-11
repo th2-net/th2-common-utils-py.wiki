@@ -109,7 +109,7 @@ from th2-common-utils import message_to_dict, dict_to_message # ...
  To convert your message into a typed message you just should call the `message_to_typed_message()` function with the following arguments:
    * `message` - required - *Message*
    * `message_type` - required - *Class object*, described in your gRPC API.
-
+> **Note**: you will lose all metadata of the Message.
    For example:
    ``` python
    from th2_grpc_act_template.act_template_typed_pb2 import ExecutionReport
