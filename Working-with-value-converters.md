@@ -24,11 +24,11 @@ The table below describes how the structures you described will be converted to 
 \* The same types of your Python objects may be converted in a different ways, see the examples below, to find it out.
 
 # Requirements
-Convertors are available in **th2-common-utils** package. To install the package run:
+Converters are available in **th2-common-utils** package. To install the package run:
 ```
 pip install th2-common-utils
 ``` 
-To use convertors in your python script import them like this:
+To use converters in your python script import them like this:
 ```python
 from th2-common-utils import message_to_dict, dict_to_message # ...
 ``` 
