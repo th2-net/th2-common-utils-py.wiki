@@ -1,1 +1,1 @@
-Python library with useful functions for **developers and QA needs**.
+*th2-common-utils-py* is Python library with useful functions for **developers and QA needs**.
