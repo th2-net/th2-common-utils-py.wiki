@@ -1,1 +1,1 @@
-Welcome to the th2-common-utils-py wiki!
+Python library with useful functions for **developers and QA needs**.
